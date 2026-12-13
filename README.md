@@ -2,6 +2,10 @@
 
 Full-stack MERN project: users add a website + keywords, the app checks Google rankings (country/device), stores history, shows trends on a dashboard, and uses AI to suggest improvements.
 
+## screenshot
+<img width="1905" height="867" alt="project screenshot 4" src="https://github.com/user-attachments/assets/38551db8-a05b-4530-9785-4fdef6dc9dc4" />
+<img width="1907" height="867" alt="project screen 5" src="https://github.com/user-attachments/assets/4aa0f372-05bc-4b6a-820a-d009bdd80b34" />
+
 ## Project structure
 
 ```
@@ -71,7 +75,7 @@ npm run worker
 
 ```
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/rankpilot
+MONGO_URI=
 JWT_SECRET=make-this-long-and-random
 CLIENT_URL=http://localhost:5173
 NODE_ENV=development
